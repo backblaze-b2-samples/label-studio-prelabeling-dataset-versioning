@@ -3,7 +3,7 @@
 # Verified together on 2026-11-23 (RT-DETR R18 loads and runs on CPU).
 # The Dockerfile installs torch from the CPU-only wheel index first.
 torch==2.15.0
-transformers==5.24.0
+transformers==5.25.0
 safetensors==0.8.0
 pillow==13.0.0
 numpy==2.5.5
